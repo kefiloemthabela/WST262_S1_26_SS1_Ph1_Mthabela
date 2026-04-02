@@ -31,7 +31,7 @@ label {
   font-weight: 500;
 }
 button {
-  background-color: #4aa2d1;
+  background-color: #003c72;
   padding: 0.5em 1em;
   border: none;
   border-radius: 8px;
@@ -46,10 +46,9 @@ a {
 button,
 a {
   color: white;
-  background-color: #003c72;
 }
 button:hover {
-  background-color: #43ace3;
+  background-color: #156bb6;
   transition: 100ms ease-in-out;
 }
 
